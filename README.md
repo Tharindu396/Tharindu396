@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Computer Engineering student (GPA **3.68 / 4.00**) who likes working across the whole stack, from containerized microservices and event-driven cloud architectures down to GPU-accelerated pipelines and robots running on real hardware.
+I'm a Computer Engineering student who likes working across the whole stack, from containerized microservices and event-driven cloud architectures down to GPU-accelerated pipelines and robots running on real hardware.
 
 - 💼 Former **Intern Software Engineer @ Xeptagon** (May – Nov 2025): Next.js, ASP.NET Core Web APIs, C#, PostgreSQL, EF Core, plus an R&D supply-chain platform on NestJS + Neo4j
 - 🔭 Building **SmartPort**, a cloud-native port management platform on Kafka-driven microservices
