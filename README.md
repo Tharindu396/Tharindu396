@@ -13,8 +13,9 @@
 
 I'm a Computer Engineering student who likes working across the whole stack, from containerized microservices and event-driven cloud architectures down to GPU-accelerated pipelines and robots running on real hardware.
 
-- 💼 Former **Intern Software Engineer @ Xeptagon** (May – Nov 2025): Next.js, ASP.NET Core Web APIs, C#, PostgreSQL, EF Core, plus an R&D supply-chain platform on NestJS + Neo4j
-- 🔭 Building **SmartPort**, a cloud-native port management platform on Kafka-driven microservices
+<!-- - 💼 Former **Intern Software Engineer @ Xeptagon** (May – Nov 2025): Next.js, ASP.NET Core Web APIs, C#, PostgreSQL, EF Core, plus an R&D supply-chain platform on NestJS + Neo4j
+- 🔭 Building **SmartPort**, a cloud-native port management platform on Kafka-driven microservices -->
+
 - ⚡ Interested in parallel and distributed computing (OpenMP, MPI, CUDA)
 - 🦀 Rust enthusiast who enjoys memory-safe, fast systems programming
 - 💬 Ask me about microservices, graph databases or HPC
